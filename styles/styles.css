@@ -259,13 +259,13 @@ button[type="submit"] {
   .contenedor {
     display: flex;
     flex-direction: column;
-    align-items: stretch;             /* estira los hijos al 100% */
-    inline-size: calc(100svw - 2rem); /* ancho = viewport - 2rem de margen total */
+    align-items: stretch;             
+    inline-size: calc(100svw - 2rem); 
     max-inline-size: 480px;
     margin: 1rem auto 1.5rem;
     padding: 1.25rem;
     border-radius: 18px;
-    box-sizing: border-box;           /* padding no suma ancho */
+    box-sizing: border-box;          
   }
 
 
@@ -314,5 +314,6 @@ button[type="submit"] {
     margin-top: .8rem;
   }
 }
+
 
 
